@@ -7,6 +7,10 @@
     "tags": [
       "java-main"
     ],
+    "env": {
+      "ZED_JAVA_RUNNABLE": "main",
+      "ZED_JAVA_MAIN_CLASS": "$ZED_CUSTOM_java_class_name"
+    },
     "shell": {
       "with_arguments": {
         "program": "/bin/sh",
@@ -25,6 +29,9 @@
       "java-test-method",
       "java-test-method-nested"
     ],
+    "env": {
+      "ZED_JAVA_RUNNABLE": "test-method"
+    },
     "shell": {
       "with_arguments": {
         "program": "/bin/sh",
@@ -43,6 +50,9 @@
       "java-test-class",
       "java-test-class-nested"
     ],
+    "env": {
+      "ZED_JAVA_RUNNABLE": "test-class"
+    },
     "shell": {
       "with_arguments": {
         "program": "/bin/sh",
